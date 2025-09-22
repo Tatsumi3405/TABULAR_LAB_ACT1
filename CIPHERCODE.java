@@ -13,7 +13,7 @@ public class CIPHERCODE {
             int cols = sc.nextInt();
             sc.nextLine();
 
-            int rows = (int)Math.ceil((double)text.length() / cols);
+            int rows = (text.length() + cols - 1) / cols;
             char[][] table = new char[rows][cols];
             String cipher = "";
 
